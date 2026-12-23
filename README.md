@@ -22,5 +22,5 @@ I build asynchronous web scrapers, data automation tools, and Telegram bots. Foc
 ---
 
 ### 📫 Контакты / Contact
-* **Telegram:** `@cryptorechange_manager` *(при желании укажи свой юзернейм)*
+* **Telegram:** `@cryptorechange_manager`
 * **GitHub:** [https://github.com](https://github.com/ezlovv)
