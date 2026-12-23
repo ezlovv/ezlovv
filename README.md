@@ -16,7 +16,7 @@ I build asynchronous web scrapers, data automation tools, and Telegram bots. Foc
 
 ---
 
-### 📌 Избранный проект / Featured Project
+### 📌 Избранный и мой первый проект / My first and featured project
 * **[cs2-price-scanner](https://github.com/ezlovv/cs2-price-scanner.git)** — асинхронный сканер и 24/7-монитор ценовых аномалий CS2 с автоопределением браузера, проверкой через Steam API и уведомлениями в Telegram (поддержка RU/RUB и EN/USDT).
 
 ---
